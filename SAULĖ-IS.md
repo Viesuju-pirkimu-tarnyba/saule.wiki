@@ -1,3 +1,7 @@
+![image](https://user-images.githubusercontent.com/61745726/79346644-483d5b00-7f3b-11ea-9243-88f8edb15a09.png)
+
+<details>
+  <summary>Apie projektą</summary>
 Viešųjų pirkimų tarnyba (toliau - VPT) įgyvendina projektą „Centrinės viešųjų pirkimų informacinės sistemos modernizavimas“ (toliau – Projektas) finansuojamą pagal 2014-2020 metų Europos Sąjungos fondų investicijų veiksmų programos projekto 10 prioriteto „Visuomenės poreikius atitinkantis ir pažangus viešasis valdymas“ 10.1.2-ESFA-V-916-01-0015 priemonė „Nacionalinių kovos su korupcija priemonių įgyvendinimas“.
 
 Projekto apimtyje VPT numato modernizuoti centrinę viešųjų pirkimų informacinę sistema – CVP IS sukuriant naują SAULĖ informacinę sistemą (toliau – SAULĖ IS).
@@ -26,3 +30,6 @@ Apmokinti visas su SAULĖ IS kūrimu ir naudojimu susijusias suinteresuotas šal
 SAULĖ IS sukūrimo rezultatas – laiku ir tinkama apimti įgyvendinti sukūrimo uždaviniai.
 
 Sistema turi būti sukurta pagal šiame dokumente 3 skyriuje aprašytus reikalavimus architektūrai ir pirkimo techninėje specifikacijoje aprašytus funkcinius ir nefunkcinius reikalavimus (techninė specifikacija bus pateikta vėliau).
+</details>
+
+
