@@ -33,3 +33,4 @@ Sistema turi būti sukurta pagal šiame dokumente 3 skyriuje aprašytus reikalav
 </details>
 
 
+# Kviečiame prisijungti 
