@@ -35,8 +35,9 @@ Sistema turi būti sukurta pagal šiame dokumente 3 skyriuje aprašytus reikalav
 
 # Kviečiame prisijungti 
 
-Atsižvelgdami į šio projekto bendrą naudą ir galimus rezultatus, kviečiame visus norinčius teikti savo idėjas, pasiūlymus, kaip galime kartu pataisyti šią SAULĖ informacinės sistemos techninę specifikaciją. Tapkime šio projekto kūrybinės komandos dalimi! 
+### Techninė specifikacija
+[**Atnaujintas failas parsisiuntimui**](https://vpt.lrv.lt/uploads/vpt/documents/files/EPS/SAULE/CVP%20IS%20techninis%20apra%C5%A1ymas%2008-31.pdf)
 
-Veiklos procesų [failą parsisiuntimui](http://vpt.lrv.lt/uploads/vpt/documents/files/EPS/SAULE/Saule%20IS%20veiklos%20procesai_v0_1.pdf) ir atskiras jo dalis rasite [čia](https://github.com/Viesuju-pirkimu-tarnyba/saule/issues/1)
 
-Savo pastabas ir pasiūlymus prašome teikti iki 2020-06-10
+### Technical specification
+[**File to download**](https://vpt.lrv.lt/uploads/vpt/documents/files/EPS/SAULE/Technical_specification.pdf)
