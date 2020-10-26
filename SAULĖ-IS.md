@@ -36,7 +36,7 @@ Sistema turi būti sukurta pagal šiame dokumente 3 skyriuje aprašytus reikalav
 # Kviečiame prisijungti 
 
 ### Techninė specifikacija
-[**Atnaujintas failas parsisiuntimui**](https://vpt.lrv.lt/uploads/vpt/documents/files/EPS/SAULE/CVP%20IS%20techninis%20apra%C5%A1ymas%2008-31.pdf)
+[**Atnaujintas failas parsisiuntimui**](https://vpt.lrv.lt/uploads/vpt/documents/files/EPS/SAULE/Saul%C4%97%20IS%20TS%202020-10-06.pdf)
 
 
 ### Technical specification
